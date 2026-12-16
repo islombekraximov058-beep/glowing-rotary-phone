@@ -98,5 +98,10 @@
     "title": "Why GPS Needs Einstein's Relativity to Work",
     "script": "Your phone uses Einstein's theory of relativity every single day. Without it, GPS maps would fail completely. GPS satellites orbit twelve thousand miles above Earth. Up there, gravity is weaker, so time ticks slightly faster than it does on the ground. It is only about thirty-eight microseconds each day. But if engineers ignored that tiny difference, your navigation app would drift by six miles every single day. That is why your phone relies on relativity.",
     "origin": "gemini"
+  },
+  {
+    "title": "Why Astronaut Footprints on the Moon Never Disappear",
+    "script": "Human footprints on the Moon could last millions of years. On Earth, wind and rain wash tracks away in minutes. But the Moon has no atmosphere and no weather. There is no breeze to sweep the dust. The only thing slowly changing the lunar surface is a quiet drizzle of tiny space dust. Every bootprint pressed into the gray soil stays perfectly preserved. And that is why human footprints on the Moon could last millions of years.",
+    "origin": "gemini"
   }
 ]
