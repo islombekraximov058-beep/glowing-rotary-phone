@@ -108,5 +108,10 @@
     "title": "The Human Body Literally Glows in the Dark",
     "script": "Your body is glowing in the dark right this second. Humans emit visible light all day long. It is a natural byproduct of cellular metabolism and biochemical reactions. But you cannot see it with the naked eye. The light is roughly one thousand times weaker than human vision can detect. Sensitive cameras have captured this faint glow, which peaks in the late afternoon. That means wherever you go, your body is glowing in the dark.",
     "origin": "gemini"
+  },
+  {
+    "title": "Why Metals Naturally Fuse Together in Outer Space",
+    "script": "In space, two pieces of metal can fuse together permanently. This bizarre phenomenon is called cold welding. On Earth, atmospheric oxygen creates a thin oxide barrier on every metal surface. This invisible shield prevents separate pieces from bonding when they touch. In the vacuum of space, there is no air to form that protective skin. When two clean metals touch out there, their atoms merge into one solid piece. Spacecraft engineers must coat every joint to prevent this from happening.",
+    "origin": "gemini"
   }
 ]
