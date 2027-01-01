@@ -133,5 +133,10 @@
     "title": "Nintendo Was Founded During the Ottoman Empire",
     "script": "Nintendo was founded while the Ottoman Empire was still alive. Long before Mario, Nintendo opened for business in 1889 in Kyoto, Japan. That was the exact year the Eiffel Tower opened. They did not make video games back then. They crafted handmade Japanese playing cards. The company even ran taxi fleets before pivoting to gaming consoles. It sounds crazy until you remember Nintendo was founded while the Ottoman Empire was still alive.",
     "origin": "gemini"
+  },
+  {
+    "title": "How Water Can Boil and Freeze at the Same Time",
+    "script": "Water can boil and freeze at the exact same time. Under normal conditions, this seems impossible. Inside a vacuum chamber, with the temperature and pressure balanced just right, liquid reaches the triple point. At this exact threshold, liquid water, solid ice, and boiling vapor coexist in complete balance. Bubbles violently erupt while crystals of ice freeze simultaneously. It looks like magic, but thermodynamics lets water boil and freeze at the exact same time.",
+    "origin": "gemini"
   }
 ]
